@@ -1,44 +1,52 @@
 Wow mutagens!
 
 {| class="wikitable"
-! Name !! Effect !! Category !! Rarity
+! Name !! Image !! Effect !! Category !! Rarity
 |-
 | '''Venom Gland'''
+| [[https://github.com/samquist/MMX816BitV/blob/main/images/icon.png|alt=text|20px]]
 | The weapon now has a 30% chance to shoot a venomous projectile that envenoms enemies. 15% chance to shoot a fang that instantly unleashes all stored venom damage without removing venom stacks.
 | Venom
 | Uncommon
 |-
 | '''Venomous Resonance'''
+| -
 | On weapon overheat, all envenomed enemies take 60 damage.
 | Venom
 | Uncommon
 |-
 | '''Venomous Siphon'''
+| -
 | 20% chance to shoot a venomous projectile. Killing an envenomed enemy refunds 33% of the overheat bar if weapon is not already overheated.
 | Venom
 | Rare
 |-
 | '''Combustion Drive'''
+| -
 | Projectiles now have a chance to burn enemies. While burning, enemies move 20% faster and take 20% more damage.
 | Fuel
 | Common
 |-
 | '''Trail Blazer'''
+| -
 | 10% chance for projectiles to leave a lingering fire trail that damages enemies passing through it.
 | Fuel
 | Common
 |-
 | '''Corpse Bomb'''
+| -
 | When an enemy dies, they have a 10% chance to explode, dealing minor damage and spreading flames in a 4 meter radius, igniting any enemies caught inside.
 | Fuel
 | Uncommon
 |-
 | '''Explosive Cooldown'''
+| -
 | Hitting the active cooldown region launches a projectile in the direction of aim that explodes on impact with an enemy or obstacle.
 | Fuel
 | Uncommon
 |-
 | '''Boomerang'''
+| -
 | Projectiles that reach their maximum range fly back toward you, damaging enemies on the return flight.
 | Standard
 | Uncommon
