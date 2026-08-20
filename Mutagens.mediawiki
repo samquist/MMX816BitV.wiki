@@ -5,7 +5,7 @@ Wow mutagens!
 |-
 | '''Venom Gland'''
 | [[https://github.com/samquist/MMX816BitV/blob/main/src/Levels/BoosterForest/bg0.png|alt=text]]
-| Has a 30% chance to shoot a venomous projectile that envenoms enemies. 15% chance to shoot a fang that instantly unleashes all stored venom damage without removing venom stacks.
+| 30% chance to shoot a venomous projectile that envenoms enemies. 15% chance to shoot a fang that instantly unleashes all stored venom damage without removing venom stacks.
 | Shot
 | Venom
 | Uncommon
