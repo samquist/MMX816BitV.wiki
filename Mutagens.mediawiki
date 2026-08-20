@@ -4,7 +4,7 @@ Wow mutagens!
 ! Name !! Image !! Effect !! Category !! Rarity
 |-
 | '''Venom Gland'''
-| [[https://github.com/samquist/MMX816BitV/blob/main/images/icon.png|alt=text|20px]]
+| [[https://github.com/samquist/MMX816BitV/blob/main/images/icon.png|alt=text]]
 | The weapon now has a 30% chance to shoot a venomous projectile that envenoms enemies. 15% chance to shoot a fang that instantly unleashes all stored venom damage without removing venom stacks.
 | Venom
 | Uncommon
