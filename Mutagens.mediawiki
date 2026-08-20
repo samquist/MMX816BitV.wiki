@@ -1,4 +1,4 @@
-Wow mutagens!
+Here's a list of all the mutagens!
 
 {| class="wikitable"
 ! Name !! Image !! Effect !! Trigger !! Type !! Rarity
